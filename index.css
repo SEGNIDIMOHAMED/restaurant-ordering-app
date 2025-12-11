@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    font-family: "Smythe", system-ui;
+    font-weight: 400;
+    font-style: normal;
+} 
+header{
+    background-image: url('images/logo.png');
+    background-size: cover;
+    background-position: center;
+    width:600px;
+    margin: auto;
+    height: 167px;
+    margin-bottom: 80px;
+    
+}
+
+main{
+    width:600px;
+    margin: auto;
+    /* margin-top: 80px; */
+}
+.order{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px #DEDEDE solid;
+    padding-bottom: 40px;
+    margin-top: 50px;
+    
+}
+.inner-order{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap:40px;
+}
+.emoji{
+    font-size: 80px;
+    /* rotate: 310deg; */
+    margin: 0;
+    padding: 0;
+    opacity: 0.75;
+}
+.title{
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.ingredients{
+    color: #8B8B8B;
+    font-size: 16px;
+    margin-top: 8px;
+}
+.price{
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.plus{
+    font-size: 32px;
+    color: #3C3C3C;
+    font-weight: normal;
+    border: 2px #DEDEDE solid;
+    width:50px;
+    border-radius: 50%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    
+} 
+
+.hidden{
+    display: none;
+}
+
+.title-client{
+    font-size: 28;
+    font-weight: normal;
+    text-align: center;
+}
+
+.order-details{
+    display: flex;
+    gap:10px;
+}
+.rmv-btn{
+    background-color: white;
+    color: #BBBBBB;   
+    border: none;
+    font-size: 12;
+    cursor: pointer;
+
+}
+
+.total{
+    display: flex;
+    justify-content: space-between;
+     border-top: 2px solid #393333;
+    margin-top: 10px;
+    padding-top: 10px;
+    align-items: center;
+}
+.total-price{
+    font-size: 28px;
+}
+
+.order-client{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    
+
+}
+p{
+    margin: 0;
+}
+
+.btn{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #16DB99;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.card{
+    display: none;
+    width:300px;
+    height: 320px;
+    /* border: 1px red solid; */
+    text-align: center;
+    box-shadow: 20px 20px 50px 15px grey;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    /* z-index: -3px; */
+    background-color: #FFFFFF;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+
+}
+
+input{
+    padding: 10px 20px;
+    width:100%;
+}
+
+.card-title{
+    margin-bottom: 40px;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.answer{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #065F46;
+    background-color: #ECFDF5;
+    padding: 20px 30px;
+    font-size: 32px;
+    text-align: center;
+}

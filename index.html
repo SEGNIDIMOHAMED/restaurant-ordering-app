@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smythe&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <!-- <img src="images/image.png" alt=""> -->
+    </header>
+    <main id="main">
+      <section id="menu"></section>
+
+      <div id="hidden" class="hidden">
+        <h3 class="title-client">Your Order</h3>
+        <div id="client-order"></div>
+
+        <div id="total" class="total"></div>
+
+        <button id="btn" class="btn">Complete order</button>
+      </div>
+    </main>
+
+    <div class="card" id="card">
+      <h3 class="card-title">Enter card details</h3>
+      <form id="card-form">
+        <input type="text" name="name" placeholder="Enter your name" required />
+        <input
+          type="text"
+          name="card-number"
+          placeholder="Enter card number"
+          required
+        />
+        <input type="text" name="cvv" placeholder="Enter CVV" required />
+        <button type="submit" class="btn">Pay</button>
+      </form>
+    </div>
+
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
